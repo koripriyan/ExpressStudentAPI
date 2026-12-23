@@ -1,0 +1,1 @@
+mongodb+srv://studentadmin:<db_password>@cluster0.p2s7gfm.mongodb.net/
